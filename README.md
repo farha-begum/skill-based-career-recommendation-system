@@ -99,6 +99,7 @@ pip install -r requirements.txt
 ```bash
 python -m streamlit run app.py
 ```
+https://skill-based-career-recommendation-system-swmfzijswuxjr8sha3wur.streamlit.app/
 
 ## 🧠 Recommendation System
 
