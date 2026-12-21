@@ -1,0 +1,42 @@
+
+interest_id,interest_name,interest_category
+1,Artificial Intelligence,Technology
+2,Machine Learning,Technology
+3,Software Development,Technology
+4,Cybersecurity,Technology
+5,Cloud Computing,Technology
+6,Robotics,Technology
+7,Web Development,Technology
+8,Mobile Application Development,Technology
+9,Data Science,Analytics
+10,Data Analytics,Analytics
+11,Statistics,Analytics
+12,Finance,Business
+13,Investment,Business
+14,Entrepreneurship,Business
+15,Marketing,Business
+16,Human Resources,Business
+17,Management,Business
+18,Education,Social
+19,Healthcare,Social
+20,Psychology,Social
+21,Law,Social
+22,Social Work,Social
+23,Architecture,Design
+24,Interior Design,Design
+25,Graphic Design,Design
+26,User Experience Design,Design
+27,Fashion Design,Design
+28,Photography,Creative Arts
+29,Film Making,Creative Arts
+30,Music,Creative Arts
+31,Journalism,Media
+32,Content Creation,Media
+33,Environmental Science,Science
+34,Physics,Science
+35,Chemistry,Science
+36,Biology,Science
+37,Mechanical Engineering,Engineering
+38,Civil Engineering,Engineering
+39,Electrical Engineering,Engineering
+40,Aerospace Engineering,Engineering

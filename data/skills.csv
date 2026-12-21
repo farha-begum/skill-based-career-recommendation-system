@@ -1,0 +1,72 @@
+
+skill_id,skill_name,skill_category
+1,Python,Programming
+2,Java,Programming
+3,C++,Programming
+4,JavaScript,Programming
+5,HTML,Web Development
+6,CSS,Web Development
+7,React,Web Development
+8,SQL,Database
+9,Excel,Data Analysis
+10,Power BI,Data Visualization
+11,Tableau,Data Visualization
+12,Machine Learning,Artificial Intelligence
+13,Deep Learning,Artificial Intelligence
+14,TensorFlow,Artificial Intelligence
+15,PyTorch,Artificial Intelligence
+16,Statistics,Mathematics
+17,Mathematics,Mathematics
+18,Communication,Soft Skills
+19,Leadership,Soft Skills
+20,Teamwork,Soft Skills
+21,Problem Solving,Soft Skills
+22,Critical Thinking,Soft Skills
+23,Creativity,Soft Skills
+24,Time Management,Soft Skills
+25,Adaptability,Soft Skills
+26,Empathy,Soft Skills
+27,Negotiation,Soft Skills
+28,Public Speaking,Soft Skills
+29,Writing,Communication
+30,Research,Professional Skills
+31,SEO,Marketing
+32,Digital Marketing,Marketing
+33,Social Media Marketing,Marketing
+34,Photoshop,Design
+35,Illustrator,Design
+36,Figma,Design
+37,AutoCAD,Engineering
+38,SolidWorks,Engineering
+39,Revit,Engineering
+40,AWS,Cloud Computing
+41,Azure,Cloud Computing
+42,Docker,DevOps
+43,Kubernetes,DevOps
+44,Linux,Operating Systems
+45,Networking,Cybersecurity
+46,Ethical Hacking,Cybersecurity
+47,Data Visualization,Data Analysis
+48,Financial Modeling,Finance
+49,Accounting,Finance
+50,Project Management,Management
+51,Agile,Management
+52,Scrum,Management
+53,Video Editing,Media
+54,Photography,Creative Arts
+55,Graphic Design,Creative Arts
+56,Animation,Creative Arts
+57,Teaching,Education
+58,Clinical Diagnosis,Healthcare
+59,Legal Research,Law
+60,Sales,Business
+61,Customer Service,Professional Skills
+62,Decision Making,Soft Skills
+63,Organization,Professional Skills
+64,Attention to Detail,Professional Skills
+65,Emotional Intelligence,Soft Skills
+66,Strategic Thinking,Management
+67,Planning,Management
+68,Research Analysis,Professional Skills
+69,Content Writing,Communication
+70,Entrepreneurship,Business

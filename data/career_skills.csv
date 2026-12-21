@@ -1,0 +1,188 @@
+
+job_id,skill_name,skill_type,importance
+1,Python,Technical,5
+1,Java,Technical,4
+1,SQL,Technical,4
+1,Git,Technical,4
+1,Problem Solving,Soft,5
+1,Communication,Soft,4
+1,Teamwork,Soft,4
+2,Python,Technical,5
+2,Machine Learning,Technical,5
+2,Statistics,Technical,5
+2,SQL,Technical,4
+2,Data Visualization,Technical,4
+2,Analytical Thinking,Soft,5
+2,Research,Soft,4
+3,Excel,Technical,5
+3,SQL,Technical,5
+3,Power BI,Technical,5
+3,Python,Technical,4
+3,Statistics,Technical,4
+3,Attention to Detail,Soft,5
+3,Analytical Thinking,Soft,5
+4,HTML,Technical,5
+4,CSS,Technical,5
+4,JavaScript,Technical,5
+4,React,Technical,4
+4,Problem Solving,Soft,5
+4,Creativity,Soft,4
+5,Java,Technical,4
+5,Kotlin,Technical,5
+5,Flutter,Technical,4
+5,Firebase,Technical,4
+5,Problem Solving,Soft,5
+5,Creativity,Soft,4
+6,Python,Technical,5
+6,Machine Learning,Technical,5
+6,Deep Learning,Technical,5
+6,TensorFlow,Technical,5
+6,PyTorch,Technical,4
+6,Research,Soft,5
+6,Analytical Thinking,Soft,5
+7,Linux,Technical,5
+7,Networking,Technical,5
+7,Python,Technical,4
+7,Ethical Hacking,Technical,5
+7,SIEM,Technical,4
+7,Critical Thinking,Soft,5
+7,Attention to Detail,Soft,5
+8,AWS,Technical,5
+8,Azure,Technical,4
+8,Docker,Technical,5
+8,Kubernetes,Technical,5
+8,Linux,Technical,4
+8,Problem Solving,Soft,5
+8,Teamwork,Soft,4
+9,Figma,Technical,5
+9,Adobe XD,Technical,4
+9,Wireframing,Technical,5
+9,Prototyping,Technical,5
+9,Creativity,Soft,5
+9,Empathy,Soft,5
+10,Photoshop,Technical,5
+10,Illustrator,Technical,5
+10,Typography,Technical,5
+10,Canva,Technical,4
+10,Creativity,Soft,5
+10,Attention to Detail,Soft,5
+11,SEO,Technical,5
+11,Google Analytics,Technical,5
+11,Social Media Marketing,Technical,5
+11,Content Marketing,Technical,5
+11,Creativity,Soft,5
+11,Communication,Soft,5
+12,Writing,Technical,5
+12,Editing,Technical,5
+12,SEO,Technical,4
+12,Research,Soft,5
+12,Creativity,Soft,5
+12,Communication,Soft,5
+13,Excel,Technical,5
+13,Financial Modeling,Technical,5
+13,Accounting,Technical,5
+13,SQL,Technical,4
+13,Analytical Thinking,Soft,5
+13,Attention to Detail,Soft,5
+14,Recruitment,Technical,5
+14,HRMS,Technical,4
+14,Payroll,Technical,4
+14,Communication,Soft,5
+14,Empathy,Soft,5
+14,Leadership,Soft,5
+15,Excel,Technical,5
+15,SQL,Technical,5
+15,Power BI,Technical,4
+15,Business Process Modeling,Technical,5
+15,Communication,Soft,5
+15,Problem Solving,Soft,5
+16,AutoCAD,Technical,5
+16,SolidWorks,Technical,5
+16,MATLAB,Technical,4
+16,Thermodynamics,Technical,5
+16,Problem Solving,Soft,5
+16,Teamwork,Soft,4
+17,AutoCAD,Technical,5
+17,Revit,Technical,5
+17,Structural Analysis,Technical,5
+17,Surveying,Technical,4
+17,Leadership,Soft,4
+17,Communication,Soft,5
+18,MATLAB,Technical,5
+18,PLC,Technical,5
+18,Circuit Design,Technical,5
+18,Electronics,Technical,5
+18,Problem Solving,Soft,5
+18,Analytical Thinking,Soft,5
+19,Lesson Planning,Technical,5
+19,Classroom Management,Technical,5
+19,Educational Technology,Technical,4
+19,Communication,Soft,5
+19,Patience,Soft,5
+19,Leadership,Soft,4
+20,Clinical Diagnosis,Technical,5
+20,Medical Knowledge,Technical,5
+20,Patient Care,Technical,5
+20,Medical Research,Technical,4
+20,Empathy,Soft,5
+20,Critical Thinking,Soft,5
+21,Patient Care,Technical,5
+21,Clinical Skills,Technical,5
+21,Medical Records,Technical,4
+21,First Aid,Technical,5
+21,Empathy,Soft,5
+21,Teamwork,Soft,5
+22,Legal Research,Technical,5
+22,Litigation,Technical,5
+22,Drafting,Technical,5
+22,Contract Law,Technical,5
+22,Negotiation,Soft,5
+22,Critical Thinking,Soft,5
+23,AutoCAD,Technical,5
+23,Revit,Technical,5
+23,SketchUp,Technical,5
+23,3D Modeling,Technical,5
+23,Creativity,Soft,5
+23,Visualization,Soft,5
+24,Business Planning,Technical,5
+24,Marketing,Technical,5
+24,Finance,Technical,5
+24,Sales Strategy,Technical,5
+24,Leadership,Soft,5
+24,Risk Management,Soft,5
+25,Agile,Technical,5
+25,Scrum,Technical,5
+25,Jira,Technical,5
+25,Project Management,Technical,5
+25,Leadership,Soft,5
+25,Communication,Soft,5
+26,C++,Technical,5
+26,C#,Technical,5
+26,Unity,Technical,5
+26,Unreal Engine,Technical,5
+26,Creativity,Soft,5
+26,Problem Solving,Soft,5
+27,Blender,Technical,5
+27,Maya,Technical,5
+27,After Effects,Technical,5
+27,3D Modeling,Technical,5
+27,Creativity,Soft,5
+27,Attention to Detail,Soft,5
+28,Photography,Technical,5
+28,Lightroom,Technical,5
+28,Photoshop,Technical,4
+28,Lighting,Technical,5
+28,Creativity,Soft,5
+28,Communication,Soft,4
+29,Writing,Technical,5
+29,Editing,Technical,5
+29,Research,Technical,5
+29,Interviewing,Technical,5
+29,Communication,Soft,5
+29,Critical Thinking,Soft,5
+30,CRM,Technical,5
+30,Sales Strategy,Technical,5
+30,Negotiation,Technical,5
+30,Market Research,Technical,4
+30,Leadership,Soft,5
+30,Persuasion,Soft,5

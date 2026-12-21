@@ -1,0 +1,42 @@
+
+hobby_id,hobby_name,hobby_category
+1,Coding,Technology
+2,Gaming,Technology
+3,Robotics,Technology
+4,Building Electronics,Technology
+5,Reading,Literature
+6,Writing,Literature
+7,Blogging,Literature
+8,Storytelling,Literature
+9,Drawing,Art
+10,Painting,Art
+11,Photography,Art
+12,Graphic Designing,Art
+13,Animation,Art
+14,Video Editing,Media
+15,Filmmaking,Media
+16,Music,Performing Arts
+17,Singing,Performing Arts
+18,Dancing,Performing Arts
+19,Acting,Performing Arts
+20,Public Speaking,Communication
+21,Debating,Communication
+22,Traveling,Lifestyle
+23,Cooking,Lifestyle
+24,Gardening,Lifestyle
+25,Volunteering,Social
+26,Helping People,Social
+27,Teaching,Social
+28,Organizing Events,Management
+29,Planning Activities,Management
+30,Solving Puzzles,Analytical
+31,Mathematics,Analytical
+32,Research,Analytical
+33,Data Analysis,Analytical
+34,Investing,Finance
+35,Entrepreneurship,Business
+36,Networking,Business
+37,Playing Sports,Sports
+38,Chess,Analytical
+39,Designing Websites,Technology
+40,Creating Content,Media
